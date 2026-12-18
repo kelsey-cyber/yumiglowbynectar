@@ -1,12 +1,10 @@
-# Gelica webfont files
+# Fonts
 
-index.html loads Gelica from this folder. Upload the licensed webfont files with these exact names (.woff2, plus .woff if you have them):
+`Gelica-Light.woff2` (Gelica Light, Latinotype) is used for headlines only:
+hero title, section titles and card titles. Body text stays Jost; the logo,
+step/mode numbers and spec values stay Cormorant Garamond (both from Google Fonts).
 
-- Gelica-Light.woff2 (weight 300)
-- Gelica-LightItalic.woff2 (300 italic)
-- Gelica-Regular.woff2 (400)
-- Gelica-Italic.woff2 (400 italic)
-- Gelica-SemiBold.woff2 (600)
-
-Until a file is here, the site falls back to Cormorant Garamond for that style.
-Gelica is a commercial typeface (Latinotype): make sure Nectar's license covers web use.
+Gelica is a commercial typeface: Nectar's license must cover web use.
+Only the Light weight is installed, so italic headline words (e.g. "Ritual,")
+are slanted by the browser. Add Gelica-LightItalic.woff2 and a matching
+@font-face rule in index.html for the true italic.
